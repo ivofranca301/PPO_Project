@@ -1,0 +1,11 @@
+descricao;duracao_min;prioridade;estado;utilizador;slot
+cozinhar jantar;60;ALTA;ATRIBUIDA;ivo3;SEG-19:00-20:00
+limpar cozinha;30;MEDIA;CONCLUIDA;denise3;SEG-20:00-20:30
+lavar roupa;45;MEDIA;PENDENTE;;
+passar a ferro;40;BAIXA;ATRIBUIDA;denise3;TER-18:00-18:40
+compras supermercado;50;ALTA;CONCLUIDA;ivo3;QUA-18:00-18:50
+aspirar casa;35;MEDIA;PENDENTE;;
+limpar casas de banho;45;ALTA;ATRIBUIDA;ivo3;QUI-19:00-19:45
+tirar o lixo;10;BAIXA;CONCLUIDA;denise3;SEX-21:00-21:10
+organizar despensa;30;MEDIA;PENDENTE;;
+preparar refeições semana;90;ALTA;ATRIBUIDA;denise3;DOM-17:00-18:30

@@ -1,0 +1,4 @@
+nicegui==2.*
+pytest>=7
+plotly>=5.0.0
+plotly[express]

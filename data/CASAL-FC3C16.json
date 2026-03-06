@@ -1,0 +1,83 @@
+[
+
+  {
+    "descricao": "cozinhar jantar",
+    "duracao_min": 60,
+    "prioridade": "ALTA",
+    "estado": "ATRIBUIDA",
+    "utilizador": "ivo3",
+    "slot": "SEG-19:00-20:00"
+  },
+  {
+    "descricao": "limpar cozinha",
+    "duracao_min": 30,
+    "prioridade": "MEDIA",
+    "estado": "CONCLUIDA",
+    "utilizador": "denise3",
+    "slot": "SEG-20:00-20:30"
+  },
+  {
+    "descricao": "lavar roupa",
+    "duracao_min": 45,
+    "prioridade": "MEDIA",
+    "estado": "PENDENTE",
+    "utilizador": null,
+    "slot": null
+  },
+  {
+    "descricao": "passar a ferro",
+    "duracao_min": 40,
+    "prioridade": "BAIXA",
+    "estado": "ATRIBUIDA",
+    "utilizador": "denise3",
+    "slot": "TER-18:00-18:40"
+  },
+  {
+    "descricao": "compras supermercado",
+    "duracao_min": 50,
+    "prioridade": "ALTA",
+    "estado": "CONCLUIDA",
+    "utilizador": "ivo3",
+    "slot": "QUA-18:00-18:50"
+  },
+  {
+    "descricao": "aspirar casa",
+    "duracao_min": 35,
+    "prioridade": "MEDIA",
+    "estado": "PENDENTE",
+    "utilizador": null,
+    "slot": null
+  },
+  {
+    "descricao": "limpar casas de banho",
+    "duracao_min": 45,
+    "prioridade": "ALTA",
+    "estado": "ATRIBUIDA",
+    "utilizador": "ivo3",
+    "slot": "QUI-19:00-19:45"
+  },
+  {
+    "descricao": "tirar o lixo",
+    "duracao_min": 10,
+    "prioridade": "BAIXA",
+    "estado": "CONCLUIDA",
+    "utilizador": "denise3",
+    "slot": "SEX-21:00-21:10"
+  },
+  {
+    "descricao": "organizar despensa",
+    "duracao_min": 30,
+    "prioridade": "MEDIA",
+    "estado": "PENDENTE",
+    "utilizador": null,
+    "slot": null
+  },
+  {
+    "descricao": "preparar refeições semana",
+    "duracao_min": 90,
+    "prioridade": "ALTA",
+    "estado": "ATRIBUIDA",
+    "utilizador": "denise3",
+    "slot": "DOM-17:00-18:30"
+  }
+]
